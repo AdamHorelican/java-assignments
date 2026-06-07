@@ -1,0 +1,24 @@
+[2026-05-28 01:27:27] [/127.0.0.1] Client connected
+[2026-05-28 01:27:27] [/127.0.0.1] Sent all vinyls to client
+[2026-05-28 01:27:32] [/127.0.0.1] Client connected
+[2026-05-28 01:27:32] [/127.0.0.1] Sent all vinyls to client
+[2026-05-28 01:27:35] [/127.0.0.1] Client connected
+[2026-05-28 01:27:35] [/127.0.0.1] Sent all vinyls to client
+[2026-05-28 01:27:54] [/127.0.0.1] add - Adam - adam - 2026
+[2026-05-28 01:27:58] [/127.0.0.1] borrow - Adam - userId: 1
+[2026-05-28 01:28:00] [/127.0.0.1] return - Born to Run
+[2026-05-28 01:28:03] [/127.0.0.1] borrow - Abbey Road - userId: 1
+[2026-05-28 01:28:05] [/127.0.0.1] return - Abbey Road
+[2026-05-28 01:28:07] [/127.0.0.1] remove - Led Zeppelin IV
+[2026-05-28 01:28:14] [/127.0.0.1] borrow - Thriller - userId: 22
+[2026-05-28 01:28:16] [/127.0.0.1] return - Thriller
+[2026-05-28 01:28:21] [/127.0.0.1] borrow - Abbey Road - userId: 22
+[2026-05-28 01:28:28] [/127.0.0.1] reserve - Abbey Road - userId: 12
+[2026-05-28 01:28:33] [/127.0.0.1] return - Abbey Road
+[2026-05-28 01:28:36] [/127.0.0.1] FAILED borrow - Abbey Road - state: Reserved
+[2026-05-28 01:28:41] [/127.0.0.1] borrow - Abbey Road - userId: 12
+[2026-05-28 01:28:44] [/127.0.0.1] remove - Abbey Road
+[2026-05-28 01:28:46] [/127.0.0.1] return - Abbey Road
+[2026-05-28 01:28:49] [/127.0.0.1] Client disconnected
+[2026-05-28 01:28:50] [/127.0.0.1] Client disconnected
+[2026-05-28 01:28:51] [/127.0.0.1] Client disconnected
